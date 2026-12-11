@@ -1,0 +1,5 @@
+[debug]
+template_dir = "/home/jramos/Documents/ramos-realty-project/src/view"
+
+[release]
+template_dir = "/home/jramos/Documents/ramos-realty-project/src/view"

@@ -1,0 +1,117 @@
+<div class="rrpm-contact">
+    <div class="rrpm-contact-heading">
+        <span class="rrpm-eyebrow">{{ translate "get-in-touch" "global:label" }}</span>
+        <h1>{{ translate "contact-page-header" "contact-page" }}</h1>
+        <p>{{ translate "contact-page-tag-line" "contact-page" }}</p>
+    </div>
+    
+    <div class="rrpm-contact-layout">
+        <!-- Contact information -->
+        <aside class="rrpm-contact-info">
+            <span class="rrpm-eyebrow">{{ translate "contact-information" "global:label" }}</span>
+            <h2>{{ translate "contact-information-header" "contact-page" }}</h2>
+            <p>{{ translate "contact-information-tag-line" "contact-page" }}</p>
+            
+            <div class="rrpm-contact-methods">
+                <div class="rrpm-contact-method">
+                    <div class="rrpm-contact-icon">☎</div>
+                    <div>
+                        <span>{{ translate "call-us" "global:label" }}</span>
+                        <a href="tel:+17748556167">774-855-6167</a>
+                    </div>
+                </div>
+                <div class="rrpm-contact-method">
+                    <div class="rrpm-contact-icon">✉</div>
+                    <div>
+                        <span>{{ translate "email-us" "global:label" }}</span>
+                        <a href="mailto:info@rrpm.llc">info@rrpm.llc</a>
+                    </div>
+                </div>
+                <div class="rrpm-contact-method">
+                    <div class="rrpm-contact-icon">⌖</div>
+                    <div>
+                        <span>{{ translate "based-in" "global:label" }}</span>
+                        <strong>New Bedford, MA</strong>
+                    </div>
+                </div>
+            </div>
+            <div class="rrpm-contact-note">
+                <span class="rrpm-eyebrow">{{ translate "contact-information-closer-header" "contact-page" }}</span>
+                <p>{{ translate "contact-information-closer-tag-line" "contact-page" }}</p>
+            </div>
+        </aside>
+        
+        <!-- Contact form -->
+        <div class="rrpm-form-panel">
+            <div class="rrpm-form-heading">
+                <h2>{{ translate "contact-form-header" "contact-page" }}</h2>
+                <p>{{ translate "contact-form-tag-line" "contact-page" }}</p>
+            </div>
+            
+            <form action="/contact/submit" method="POST" class="rrpm-form">
+                <div class="rrpm-form-field">
+                    <label for="name">{{ translate "full-name" "global:label" }} <span>*</span></label>
+                    <input type="text" name="name" id="name" placeholder="{{ translate "placeholder-name" "global:label" }}" autocomplete="name" required tag-contact-name>
+                </div>
+                <div class="rrpm-form-row">
+                    <div class="rrpm-form-field">
+                        <label for="email">{{ translate "email-address" "global:label" }} <span>*</span></label>
+                        <input type="email" name="email" id="email" placeholder="{{ translate "placeholder-email-address" "global:label" }}" autocomplete="email" required tag-contact-email>
+                    </div>
+                    
+                    <div class="rrpm-form-field">
+                        <label for="phone">{{ translate "phone-number" "global:label" }}</label>
+                        <input type="tel" name="phone" id="phone" placeholder="{{ translate "placeholder-phone-number" "global:label" }}" autocomplete="tel" tag-contact-phone>
+                    </div>
+                </div>
+                
+                <div class="rrpm-form-field">
+                    <label for="message">{{ translate "your-message" "global:label" }} <span>*</span></label>
+                    <textarea name="message" id="message" rows="5" placeholder="{{ translate "placeholder-request-message" "global:label" }}" required tag-contact-message></textarea>
+                </div>
+                
+                <div class="rrpm-sms-consent">
+                    <input type="checkbox" name="smsAgreement" id="smsAgreement" value="0" tag-sms-agreement>
+                    <label for="smsAgreement">
+                        {{ translate "sms-agreement" "global:label" }}
+                    </label>
+                </div>
+                
+                <div class="rrpm-form-actions">
+                    <input type="hidden" name="invoice-number" id="invoice-number" tabindex="-1" aria-hidden="true">
+                    <input type="hidden" name="require-input" id="require-input" value="136f27c6fe3a667599cc39d3c81076a8" tabindex="-1" aria-hidden="true">
+                    <button type="submit" name="submit" class="rrpm-submit" tag-submit-btn>
+                        {{ translate "send-message" "global:label" }}
+                        <span aria-hidden="true">&rarr;</span>
+                    </button>
+                    <span class="rrpm-required-note">* {{ translate "required-fields" "global:label" }}</span>
+                </div>
+                
+                <div class="rrpm-form-result" role="status" aria-live="polite" hidden tag-result-container>
+                    <span tag-result-message></span>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('result')) {
+        if (params.get('result') === 'success') {
+            $('[tag-result-container]').show();
+            $('[tag-result-message]').text('Your request has been sent!');
+        } else {
+            $('[tag-result-container]').show();
+            $('[tag-result-message]').text('Something went wrong!');
+        }
+    }
+    document.addEventListener('DOMContentLoaded', e => {
+        for (let checkbox of document.querySelectorAll('input[type=checkbox]')) {
+        checkbox.value = checkbox.checked ? 1 : 0;
+        checkbox.addEventListener('change', e => {
+                e.target.value = e.target.checked ? 1 : 0;
+           });
+        }
+    });
+</script>

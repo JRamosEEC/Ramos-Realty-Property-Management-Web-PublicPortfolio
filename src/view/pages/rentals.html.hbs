@@ -1,0 +1,217 @@
+<div class="main-container">
+    <div class="rentals-page-heading">
+        <div class="rentals-heading-content">
+            <h1>{{ translate "available-rentals" "rentals-page" }}</h1>
+            {{ translate "available-rentals-tag-line" "rentals-page" }}
+            <div class="rentals-heading-accent"></div>
+        </div>
+
+        <div class="rentals-heading-benefits">
+            <div class="rentals-heading-benefit">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 10L12 3L21 10V21H3V10Z"></path>
+                    <path d="M9 21V13H15V21"></path>
+                </svg>
+                <span>{{ translate "professionally-managed" "global:label" }}</span>
+            </div>
+
+            <div class="rentals-heading-benefit">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2L20 5V11C20 16 17 20 12 22C7 20 4 16 4 11V5L12 2Z"></path>
+                    <path d="M8 12L11 15L16 9"></path>
+                </svg>
+                <span>{{ translate "safe-and-secure" "global:label" }}</span>
+            </div>
+
+            <div class="rentals-heading-benefit">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21L2.5 11.5V6.5L6 3H9L12 6L15 3H18L21.5 6.5V11.5L12 21Z"></path>
+                </svg>
+                <span>{{ translate "responsive-support" "global:label" }}</span>
+            </div>
+        </div>
+    </div>
+    <div class="container-section vertical light rentals-container"  tag-rentals-container>
+        <a href="" class="card-container rental-container hide" tag-placeholder-rental>
+            <div class="container-overlay-light"></div>
+
+            <div class="image-container rental-image" style="position:relative;z-index:100;padding-bottom:1px;width:320px;">
+                <img src="images/demo-rental.jpeg" alt="Available rental image" style="border-radius:5px;background-color:#1E1E1E;" loading="lazy" tag-rental-img></img>
+                <div class="rental-image-count" tag-rental-image-count-container>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M14 4H10L8 7H4C2.9 7 2 7.9 2 9V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V9C22 7.9 21.1 7 20 7H16L14 4Z"></path>
+                        <circle cx="12" cy="13.5" r="3.5"></circle>
+                    </svg>
+                    <span tag-rental-image-count>0 {{ translate "photos" "global:label" }}</span>
+                </div>
+            </div>
+
+            <div class="container-section vertical no-pad info-section" style="height:100%;width: 100%">
+                <div class="container-section no-pad" style="justify-content:space-between;align-items:flex-end;gap:10px;">
+                    <div class="rental-price-tab">
+                        <h3 class="no-margin" tag-rental-price>$1000.00</h3>
+                    </div>
+                    <div class="container-section info-tab-container no-pad" style="width:auto;margin-right:20px;" tag-rental-location-container>
+                        <img src="images/services-location-icon.png" alt="Location indicator icon" style="min-width:20px;width:20px;height:20px;color:#c4ae59;filter: brightness(0) saturate(100%) invert(74%) sepia(19%) saturate(730%) hue-rotate(8deg) brightness(92%) contrast(87%);" loading="lazy"></img>
+                        <span tag-rental-location>N/A</span>
+                    </div>
+                </div>
+                <div class="container-section no-pad" style="gap:8%;height:100%;">
+                    <div class="container-section vertical" style="height:100%;position:relative;align-items:flex-start;text-align:left;justify-content:space-between;padding-top:4px;padding-bottom:4px;padding-left:20px;padding-right:8px;">
+                        <div class="container-section no-pad" style="align-items:center;text-align:left;justify-content:space-between;">
+                            <h1 style="margin:2px;" tag-rental-address></h1>
+                        </div>
+
+                        <div class="rental-description">
+                            <span tag-rental-description></span>
+                        </div>
+
+                        <div class="rental-divider"></div>
+
+                        <div class="container-section no-wrap" style="display: flex;width: auto;align-items: flex-end;padding: 0;padding-bottom: 5px;gap: 60px;">
+                            <div class="container-section" style="text-wrap:nowrap;gap:7px;">
+                                <img src="images/services-bed-icon.png" alt="Bed count icon" style="min-width:25px;width:25px;height:25px;" loading="lazy"></img>
+                                <span tag-rental-beds></span>
+                            </div>
+                            <div class="container-section" style="text-wrap:nowrap;gap:7px;">
+                                <img src="images/services-bath-icon.png" alt="Bath count icon" style="min-width:25px;width:25px;height:25px;" loading="lazy"></img>
+                                <span tag-rental-baths></span>
+                            </div>
+                            <div class="container-section" style="text-wrap:nowrap;gap:7px;">
+                                <img src="images/services-square-feet-icon.png" alt="Square footage icon" style="min-width:25px;width:25px;height:25px;" loading="lazy"></img>
+                                <span tag-rental-area></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container-section vertical" style="height:100%;width:35%;justify-content:flex-end;align-items:flex-end;padding:20px;">
+                        <span class="rental-view-details">
+                            <span>
+                                {{ translate "view-details" "global:label" }}
+                                <span class="rental-view-arrow" aria-hidden="true">&rarr;</span>
+                            </span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <!-- Need To Turn Into Component Along With The Rental Sections -->
+    <div class="modal-container vertical inactive" tag-rental-modal>
+        <div class="container-section no-pad" style="height:100%;width:100%;border-radius:10px;overflow:hidden;color:white;border: 1px solid rgba(196, 174, 89, .40);" tag-rental-modal-content>
+            <div class="container-section vertical darker" style="height:100%;width:100%;justify-content:flex-start;align-items:flex-start;overflow-y:auto;padding:14px;gap:10px;">
+                <div class="container-section no-pad" style="justify-content:space-between;">
+                    <div class="container-section vertical no-pad" style="align-items:flex-start;justify-content:flex-start;height:100%;gap:7px;">
+                        <div class="section-eyebrow" style="letter-spacing:0px;font-size:11px;">{{ translate "property-details" "rentals-page" }}</div>
+                        <span style="font-family:Arial;font-weight:bold;font-size:18px;" tag-modal-rental-address>Placeholder Address</span>
+                        <div class="container-section info-tab-container no-pad" style="width:auto;margin-right:20px;margin-top:3px;margin-bottom:10px;font-size:12px;color:#aaaaaa" tag-rental-location-container>
+                            <img src="images/services-location-icon.png" alt="Location indicator icon" style="min-width:15px;width:15px;height:15px;color:#c4ae59;filter: brightness(0) saturate(100%) invert(74%) sepia(19%) saturate(730%) hue-rotate(8deg) brightness(92%) contrast(87%);" loading="lazy"></img>
+                            <span tag-modal-rental-location>N/A</span>
+                        </div>
+                    </div>
+                    <div class="container-section no-pad" style="justify-content:flex-end;">
+                        <div class="dark-text btn gold rounded" style="cursor:default !important;">
+                            <span style="font-weight:bold;" tag-modal-rental-price>Placeholder Address</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="container-section no-pad" style="width:100%;justify-content:flex-start;align-items:flex-start;">
+                    <div class="carousel-container" style="width:100%" tag-carousel-container>
+                        <!-- Auto Scroll Until Interacted -->
+                        <div class="carousel-arrow left" tag-carousel-btn-left><div></div></div>
+                        <div class="carousel-arrow right" tag-carousel-btn-right><div></div></div>
+                        <div class="carousel-indicator-container hide" tag-image-indicator-container>
+                            <div class="carousel-image-indicator hide" tag-image-indicator-placeholder></div>
+                        </div>
+                        <div class="image-container" style="width:100%;height:auto;max-height:330px;" tag-card-container>
+                            <img src="images/demo-rental.jpeg" alt="Available rental image" style="width:100%;object-fit:cover;border-radius:8px;" class="hide" tag-modal-rental-image-placeholder loading="lazy"></img>
+                        </div>
+                    </div>
+                </div>
+                <div class="container-section no-pad no-wrap" style="display: flex;width: auto;padding: 0;padding-bottom: 5px;gap: 18px;">
+                    <div class="container-section no-pad" style="text-wrap:nowrap;gap:6px;">
+                        <img src="images/services-bed-icon.png" alt="Bed count icon" style="min-width:12px;width:12px;height:12px;filter: brightness(0) saturate(100%) invert(74%) sepia(19%) saturate(730%) hue-rotate(8deg) brightness(92%) contrast(87%);" loading="lazy"></img>
+                        <span style="font-size:12px;color:#aaaaaa;" tag-modal-rental-beds>3 {{ translate "bed" "global:label" }}</span>
+                    </div>
+                    <div class="container-section no-pad" style="text-wrap:nowrap;gap:6px;">
+                        <img src="images/services-bath-icon.png" alt="Bath count icon" style="min-width:12px;width:12px;height:12px;filter: brightness(0) saturate(100%) invert(74%) sepia(19%) saturate(730%) hue-rotate(8deg) brightness(92%) contrast(87%);" loading="lazy"></img>
+                        <span style="font-size:12px;color:#aaaaaa;" tag-modal-rental-baths>1 {{ translate "bath" "global:label" }}</span>
+                    </div>
+                    <div class="container-section no-pad" style="text-wrap:nowrap;gap:6px;">
+                        <img src="images/services-square-feet-icon.png" alt="Square footage icon" style="min-width:12px;width:12px;height:12px;filter: brightness(0) saturate(100%) invert(74%) sepia(19%) saturate(730%) hue-rotate(8deg) brightness(92%) contrast(87%);" loading="lazy"></img>
+                        <span style="font-size:12px;color:#aaaaaa;" tag-modal-rental-area>900 Sq. Feet</span>
+                    </div>
+                </div>
+
+                <div class="container-section no-pad" style="width:100%;">
+                    <div class="horizontal-divider light" style="height: 2px; border-radius: 12px;"></div>
+                </div>
+                <div class="spacer"></div>
+
+                <div class="container-section no-pad" style="width:100%;justify-content:flex-start;align-items:flex-start;gap:20px;">
+                    <div class="container-section vertical no-pad" style="width:100%;justify-content:flex-start;align-items:flex-start;gap:10px;">
+                        <span style="font-size:14px;color:#aaaaaa;">{{ translate "location" "global:label" }}</span>
+                        <iframe
+                            frameborder="0"
+                            class="map-frame"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Google maps showing the location of this rental"
+                            src=""
+                            allowfullscreen
+                            tag-modal-rental-map-embed
+                        >
+                        </iframe>
+                    </div>
+                    <div class="container-section vertical no-pad" style="width:100%;height:100%;justify-content:space-between;align-items:flex-start;gap:10px;">
+                        <span style="font-size:14px;">{{ translate "apply-property-header" "rentals-page" }}</span>
+                        <span style="font-size:14px;color:#aaaaaa;">{{ translate "apply-property-ta-line" "rentals-page" }}</span>
+                        <div class="dark-text btn gold rounded" style="width:100%;margin-bottom:1px;padding-bottom:13px;padding:top:13px;" tag-modal-apply-btn>
+                            <span style="font-weight:bold;cursor:pointer;">{{ translate "apply-now" "global:label" }}</span>
+                            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" class="InlineIcon-KLrnew" data-d-component="icon" data-d-inline="" style="width: 12px; height: 12px; display: inline-block; vertical-align: calc(0.5cap - 6px);">
+                                <path fill-rule="evenodd" d="M16.243 6.757a1 1 0 0 1 1 1v7.072a1 1 0 0 1-2 0v-4.657L8.464 16.95a1 1 0 0 1-1.414-1.414l6.778-6.779H9.172a1 1 0 0 1 0-2h7.07Z" clip-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container-section no-pad" style="width:100%;">
+                    <div class="horizontal-divider light" style="border-radius: 12px;"></div>
+                    <div class="spacer"></div>
+                </div>
+
+                <div class="container-section vertical no-pad" style="width:100%;justify-content:flex-start;align-items:flex-start;gap:15px;" tag-modal-rental-features-section>
+                    <span style="font-family:Arial;font-weight:bold;font-size:18px;">{{ translate "property-features" "rentals-page" }}</span>
+                    <div class="container-section no-pad" style="width:100%;justify-content:flex-start;align-items:flex-start;gap:10px;flex-wrap:wrap;" tag-modal-rental-features-container>
+                        <div class="hide rental-feature" tag-modal-rental-feature-placeholder>
+                            <span>Features Placeholder</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container-section no-pad hide" style="width:100%;">
+                    <div class="spacer-half"></div>
+                </div>
+
+                <div class="container-section vertical no-pad hide" style="width:100%;justify-content:flex-start;align-items:flex-start;gap:15px;">
+                    <span style="font-family:Arial;font-weight:bold;font-size:18px;">{{ translate "details" "global:label" }}</span>
+                    <div class="rental-divider"></div>
+                    <div class="container-section no-pad vertical" style="justify-content:flex-start;align-items:flex-start;width:min-content;">
+                        <span tag-modal-rental-details>Details Placeholder</span>
+                    </div>
+                </div>
+
+                <div class="container-section no-pad" style="width:100%;">
+                    <div class="spacer-half"></div>
+                </div>
+
+                <div class="container-section vertical no-pad" style="width:100%;justify-content:flex-start;align-items:flex-start;gap:15px;">
+                    <span style="font-family:Arial;font-weight:bold;font-size:18px;">{{ translate "description" "global:label" }}</span>
+                    <div class="rental-divider"></div>
+                    <div class="container-section no-pad" style="white-space:pre-line;text-align:left;line-height:1.75em;">
+                        <span style="color:#aaaaaa" tag-modal-rental-description>Description Placeholder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,41 @@
+<div class="rrpm-navbar-spacer"></div><div class="navbar-container">
+    <div class="navbar-logo-container">
+        <a href="/" class="navbar-logo">
+            <img src="images/realty-logo.png" alt="Ramos Realty Property Management Logo"></img>
+        </a>
+    </div>
+    <div class="navbar-sections">
+        <a href="/" class="navbar-section" tag-nav-route="home">
+            <span>Home</span>
+        </a>
+        <a href="/rentals" class="navbar-section" tag-nav-route="rentals">
+            <span>Rentals</span>
+        </a>
+        <a href="/contact" class="navbar-section" tag-nav-route="contact">
+            <span>Contact Us</span>
+        </a>
+
+        <div class="vertical-rule" style="height:50%;margin-left:0.25em"></div>
+
+        <div class="navbar-social-logo-container">
+            <a class="navbar-section navbar-social-logo" href="https://www.instagram.com/ramosrealtypropertymanagement">
+                <img class="monochromatic-logo" alt="Monochromatic Instagram logo" src="images/instagram-logo-icon.png" style="width:1.25em"></img>
+                <img class="color-logo-overlay" alt="Chromatic Instagram logo" src="images/instagram-logo-color-icon.png" style="width:1.25em;font-size:150%;"></img>
+            </a>
+            <a class="navbar-section navbar-social-logo" href="https://www.facebook.com/RamosRealtyPropertyManagementLLC">
+                <img class="monochromatic-logo" alt="Monochromatic Facebook logo" src="images/facebook-logo-icon.png" style="width:1.25em;padding-right:0.1em;"></img>
+                <img class="color-logo-overlay" alt="Chromatic Facebook logo" src="images/facebook-logo-color-icon.png" style="width:1.25em;font-size:180%;"></img>
+            </a>
+            <a class="navbar-section navbar-social-logo" href="https://www.linkedin.com/company/rrpm/">
+                <img class="monochromatic-logo" alt="Monochromatic LinkedIn logo" src="images/linkedin-logo-icon.png" style="width:1.25em;"></img>
+                <img class="color-logo-overlay" alt="Chromatic LinkedIn logo" src="images/linkedin-logo-color-icon.png" style="width:1.25em;font-size:150%;"></img>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="navbar-spacer"></div>
+
+<!-- Add js file -->
+<script>
+    $(`[tag-nav-route='${varStore['currentPage']}']`).addClass('active');
+</script>
