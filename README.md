@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./public/images/banner-logo.jpg">
+    <img src="./src/public/images/banner-logo.jpg" style="max-width: 50%;border-radius: 10px;">
 </div>
 
 # Ramos Realty Property Management – Website & Web Application
@@ -31,3 +31,7 @@ The application is built using **Rust (Axum)** with a MySQL database and Handleb
 - **Infrastructure:** AWS, RDS, IAM, ECS, EC2 (Entire Portfolio Run By A t2.nano), Docker, Nginx
 - **Networking:** Route53 Name Servers & Nginx Acting As A Reverse Proxy, TLS/SSL certificates (Let's Encrypt W/ Automated Renewal)
 
+## AWS Cloud Design Diagram
+<div align="center">
+    <img src="./src/public/images/Ramos_Portfolio_Cloud.drawio.png">
+</div>
