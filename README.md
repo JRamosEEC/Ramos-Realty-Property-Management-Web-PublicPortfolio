@@ -21,7 +21,6 @@ The application is built using **Rust (Axum)** with a MySQL database and Handleb
 - **Interactive Property Listings:** Custom property cards, detailed property modals, image carousels, property features, and application links, with support for direct linking to individual listings.
 - **Contact & Inquiry System:** Backend-processed contact submissions with automated validation and spam-prevention mechanisms.
 - **Containerized Deployment:** Multi-stage Docker builds, optimized production images, and Nginx reverse proxy configuration for application delivery and subdomain routing.
-p
 
 ## Technology Stack
 
