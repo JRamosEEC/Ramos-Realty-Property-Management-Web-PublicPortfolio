@@ -29,7 +29,7 @@ The application is built using **Rust (Axum)** with a MySQL database and Handleb
 - **External Integrations:** Rentec, Google Maps API
 - **Templating:** Handlebars
 - **Frontend:** Vanilla JavaScript, JQuery (Limited), HTML, CSS
-- **Infrastructure:** AWS, RDS, IAM, ECS, EC2 (Entire Portfolio Run By A t2.nano), Docker, Nginx
+- **Infrastructure:** AWS, RDS, IAM, ECS, EC2 (Linux) (Entire Portfolio Run By A t2.nano), Docker, Nginx
 - **Networking:** Route53 Name Servers & Nginx Acting As A Reverse Proxy, TLS/SSL certificates (Let's Encrypt W/ Automated Renewal)
 
 ## AWS Cloud Design Diagram
