@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./src/public/images/banner-logo.jpg">
+    <img src="./src/public/images/banner-logo.jpg" alt="Ramos Realty Property Management Logo" style="width:75%;border-radius: 10px;"
 </div>
 
 # Ramos Realty Property Management – Website & Web Application
