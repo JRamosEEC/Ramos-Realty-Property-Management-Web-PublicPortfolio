@@ -15,11 +15,13 @@ The application is built using **Rust (Axum)** with a MySQL database and Handleb
 ## Key Features & Integrations
 
 - **Custom Content Management & Translation System:** An authenticated, dedicated subdomain ([translation.ramosrealtypropertymanagement.com](https://translation.ramosrealtypropertymanagement.com)) providing an on-page content tagging, editing, and translation interface. This system uses a database-driven translation structure to support dynamic content updates without requiring changes to the underlying application.
+- **Search Engine Optimization (SEO):** Significant improvements to technical and on-page SEO, including structured metadata, optimized page titles and descriptions, semantic HTML, and search-engine-friendly URLs. Additional optimizations focus on page performance, responsive design, crawlability, and search engine accessibility to improve organic search visibility.
 - **Rentec Integration:** Dynamically retrieves and displays available rental properties, including property details, pricing, images, and availability information.
 - **Google Maps Integration:** Displays rental property locations through interactive map embeds.
 - **Interactive Property Listings:** Custom property cards, detailed property modals, image carousels, property features, and application links, with support for direct linking to individual listings.
 - **Contact & Inquiry System:** Backend-processed contact submissions with automated validation and spam-prevention mechanisms.
 - **Containerized Deployment:** Multi-stage Docker builds, optimized production images, and Nginx reverse proxy configuration for application delivery and subdomain routing.
+p
 
 ## Technology Stack
 
@@ -33,5 +35,5 @@ The application is built using **Rust (Axum)** with a MySQL database and Handleb
 
 ## AWS Cloud Design Diagram
 <div align="center">
-    <img src="./src/public/images/Ramos_Portfolio_Cloud.drawio.png">
+    <img src="./src/public/images/Ramos_Portfolio_Cloud_Diagram.drawio.png">
 </div>
